@@ -1,1 +1,22 @@
-# 0. Who Dis?\n\nThis exercise creates a script that prints the effective username, transfers it to the target machine, and runs it over SSH.\n\n## Local test\n\nMake 0-its_me.sh executable, then run it locally.\n\n## Transfer and run\n\nCopy 0-its_me.sh to the student's home directory with scp. Connect with ssh and run the script. Copy the flag from the remote 0-flag.txt, then download that file to the local directory with scp.
+# 0. Who Dis?
+
+This exercise prints the effective username locally and on a target machine.
+
+## Local test
+
+Make 0-its_me.sh executable, then run it locally:
+
+    chmod +x 0-its_me.sh
+    ./0-its_me.sh
+
+## Transfer and remote execution
+
+Copy the script to the target, connect over SSH, and run it:
+
+    scp 0-its_me.sh student@<Your_IP>:/home/student/
+    ssh student@<Your_IP>
+    ./0-its_me.sh
+
+Copy the flag from the remote 0-flag.txt, then download that file locally:
+
+    scp student@<Your_IP>:/home/student/0-flag.txt .
