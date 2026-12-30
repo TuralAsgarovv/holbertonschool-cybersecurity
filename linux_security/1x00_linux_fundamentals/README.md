@@ -4,7 +4,7 @@ This exercise prints the effective username locally and on a target machine.
 
 ## Local test
 
-Make 0-its_me.sh executable, then run it locally:
+Make `0-its_me.sh` executable, then run it locally:
 
     chmod +x 0-its_me.sh
     ./0-its_me.sh
@@ -17,6 +17,6 @@ Copy the script to the target, connect over SSH, and run it:
     ssh student@<Your_IP>
     ./0-its_me.sh
 
-Copy the flag from the remote 0-flag.txt, then download that file locally:
+Copy the flag from the remote `0-flag.txt`, then download that file locally:
 
     scp student@<Your_IP>:/home/student/0-flag.txt .
