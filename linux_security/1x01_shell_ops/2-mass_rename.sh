@@ -1,3 +1,2 @@
 #!/bin/bash
-set -o pipefail
-find "$1" -maxdepth 1 -type f -name '*.log' -print0 | xargs -0 -r -I{} mv -- "{}" "{}.old"
+set -o pipefail; find "$1" -maxdepth 1 -type f -name '*.log' -print0 | xargs -0 -r -I{} mv -- "{}" "{}.old"
